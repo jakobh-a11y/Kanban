@@ -1,0 +1,112 @@
+:root {
+    --bg-color: #d7e7ff;
+    --bg-gradient-color: #b6f0dc;
+    --text-color: #263445;
+    --card-color: #ffffff;
+    --box-color: #b8f2d5;
+}
+
+body, h1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.info-card {
+  width: 700px;
+  margin-top: 45px;
+  padding: 25px 20px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 4px 10px 15px rgba(0, 0, 0, 0.3);
+  display :flex;
+  align-items: center;
+  flex-direction: column;
+}
+.bokser {
+    width: 680px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+body {
+    background-color: white;
+}
+
+body {
+    background: linear-gradient(135deg, var(--bg-color), var(--bg-gradient-color)) fixed;
+    color: var(--text-color);
+    transition:0.3s;
+}
+
+.info-card {
+    background-color: var(--card-color);
+}
+
+body.dark-mode {
+    --bg-color: #101a35;
+    --bg-gradient-color: #512b70;
+    --text-color: #e8edf4;
+    --card-color: #263241;
+    --box-color: #3b2d70;
+}
+.bok {
+    width: 200px;
+    background-color: var(--box-color);
+    box-shadow: 2px 2px 10px 5px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+.slett-knapp, .flytt-knapp {
+    margin-left: 6px;
+    border: 0;
+    border-radius: 4px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+.flytt-knapp:hover {
+    background-color: #26a5f9;
+    transform: translateY(-1px);
+}
+
+.flytt-knapp:active {
+    transform: translateY(1px) scale(0.98);
+    background-color: #2772a5;
+}
+
+.flytt-knapp {
+    background-color: #3498db;
+    color: white;
+        transition: background-color 0.2 ease, transform 0.1s ease;
+}
+
+.slett-knapp:hover {
+    transform: translateY(-1px);
+    background-color: #f4220b;
+}
+
+.slett-knapp:active {
+    background-color: #c2392a;
+    transform: translateY(1px) scale(0.98);
+}
+
+.slett-knapp {
+    background-color: #e74c3c;
+    color: white;
+        transition: background-color 0.2 ease, transform 0.1s ease;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.Maximillian {
+    position: fixed;
+    bottom: 6.7px;
+    left: 20px;
+}
