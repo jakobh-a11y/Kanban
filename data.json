@@ -1,0 +1,24 @@
+{
+  "projects": 
+  [
+    {
+      "id": "p1", 
+      "name": "Personlig", 
+      "color": "#4f46e5", 
+      "description": "Mine personlige oppgaver" 
+    } 
+  ], 
+  "tasks": 
+  [
+    { 
+      "id": "t1", 
+      "projectId": "p1", 
+      "title": "Eksempeloppgave", 
+      "description": "", 
+      "status": "todo", 
+      "priority": "medium", 
+      "date": "2026-12-31", 
+      "tags": [] 
+    } 
+  ] 
+}
